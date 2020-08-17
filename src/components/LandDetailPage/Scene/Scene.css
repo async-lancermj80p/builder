@@ -9,7 +9,7 @@
   border-top: 1px solid var(--divider);
 }
 
-.Scene:hover {
+.Scene.clickable:hover {
   background-color: rgba(36, 33, 41, 0.4);
   cursor: pointer;
 }
@@ -19,6 +19,8 @@
   height: 64px;
   background-size: cover;
   background-position: center;
+  background-color: var(--card);
+  background-image: url(../../../images/watermelon.svg);
   border-radius: 8px;
   margin-right: 24px;
 }
@@ -47,4 +49,14 @@
 .Scene .stat {
   display: flex;
   flex-direction: column;
+  min-width: 96px;
+}
+
+.Scene .stat + .stat {
+  margin-left: 32px;
+}
+
+.Scene .ui.dropdown {
+  position: absolute;
+  right: 0px;
 }
