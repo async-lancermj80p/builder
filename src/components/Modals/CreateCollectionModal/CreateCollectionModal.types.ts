@@ -2,11 +2,6 @@ import { Dispatch } from 'redux'
 import { ModalProps } from 'decentraland-dapps/dist/providers/ModalProvider/ModalProvider.types'
 import { SaveCollectionRequestAction, saveCollectionRequest } from 'modules/collection/actions'
 
-export enum CreateItemView {
-  IMPORT = 'import',
-  DETAILS = 'details'
-}
-
 export type Props = ModalProps & {
   address?: string
   isLoading: boolean
